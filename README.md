@@ -4,9 +4,15 @@
 
 Official TypeScript client for the [n0brains Signals API](https://n0brains.com/docs/). Runtime-agnostic — works on Node 18+, Bun, Deno, Cloudflare Workers, and browsers. Full typings, retries, and a WebSocket helper for the real-time stream.
 
+> **⚠️ Not yet published to npm.** `@n0brains/client` is the intended package name but isn't claimed yet. For now install from source:
+> ```bash
+> npm install github:sbynode-ux/n0brains-ts
+> ```
+
 ## Install
 
 ```bash
+# once published to npm:
 npm  install @n0brains/client
 pnpm add @n0brains/client
 bun  add @n0brains/client
